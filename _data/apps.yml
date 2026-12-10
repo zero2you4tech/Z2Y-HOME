@@ -761,17 +761,21 @@
     zh: Z2Y Command Manager
     en: Z2Y Command Manager
   tagline:
-    zh: 把历史命令变成可复用工作流
-    en: Turn command history into reusable workflows
+    zh: 功能已并入我的macOS
+    en: Now part of My macOS
   summary:
-    zh: 面向命令行的搜索、分组与批处理中心，让常用命令和任务路径更容易被找回与执行。
-    en: A command center for searching, grouping, and rerunning terminal commands
-      and batch tasks.
+    zh: Z2Y Command Manager 的命令历史、分组、目录复用和终端组能力已并入“我的macOS”的「我的命令」工作台。此页保留项目说明，请前往新应用继续使用。
+    en: Z2Y Command Manager's command history, groups, saved directories, and terminal
+      groups now live in My Commands inside My macOS. This page remains as a project
+      reference; continue in the new app.
   description:
-    zh: Z2Y Command Manager 用来集中管理命令历史、场景与路径分组，并支持便捷查找和批处理任务。 当前项目仍在持续开发中，具体能力以仓库更新为准。
-    en: Z2Y Command Manager centralizes command history, path and scenario groups,
-      search, execution, and batch tasks. The project is still under active development;
-      check the repository for updates.
+    zh: Z2Y Command Manager 不再作为独立应用继续发布。原来的历史命令搜索、场景与路径分组、批处理任务，以及后续的终端组能力，已经归并到“我的macOS”的「我的命令」工作台。请点击“前往我的macOS”，在应用详情页获取最新版本、安装方式和完整说明。现有仓库继续保留，作为该项目的历史记录与源码参考。
+    en: Z2Y Command Manager is no longer maintained as a separate app. Command-history
+      search, scenario and path groups, batch tasks, and the later terminal-group
+      workflow have been merged into My Commands inside My macOS. Use the “Open My
+      macOS” button to find the current release, installation notes, and complete
+      documentation. The repository remains available as project history and source
+      reference.
   logo: "/assets/apps/Z2Y-CMD/logo.png"
   accent: "#77d6b4"
   platforms:
@@ -783,32 +787,52 @@
   featured: false
   version: ''
   version_label:
-    zh: 开发中
-    en: In development
+    zh: 已并入我的macOS
+    en: Merged into My macOS
   released_at: ''
-  updated_at: ''
+  updated_at: '2026-12-10'
   min_os:
     zh: macOS
     en: macOS
   links:
     source: https://github.com/zero2you4tech/Z2Y-CMD
     primary_label:
-      zh: 查看仓库
-      en: View repository
+      zh: 前往我的macOS
+      en: Open My macOS
+    primary: "/apps/my-macos/"
   highlights:
-  - zh: 历史命令存储与搜索
-    en: Store and search command history
-  - zh: 场景与路径分组
-    en: Scenario and path grouping
-  - zh: 批处理任务管理
-    en: Batch task management
+  - zh: 能力已由我的macOS 的「我的命令」工作台持续维护
+    en: Actively maintained as My Commands inside My macOS
+  - zh: 历史命令存储、搜索与按目录复用
+    en: Store, search, and reuse command history by directory
+  - zh: 业务分组、场景与路径坐标
+    en: Business groups, scenarios, and saved paths
+  - zh: 多命令批量创建分栏或 Tab 终端组
+    en: Create split or tabbed terminal groups from multiple commands
   requirements:
-  - zh: 开发状态与可用性请以仓库为准
-    en: Check the repository for current status and availability
+  - zh: 不再需要单独安装 Z2Y Command Manager
+    en: Z2Y Command Manager no longer needs a separate installation
+  - zh: 请前往我的macOS 应用页查看当前系统要求与下载方式
+    en: See the My macOS app page for current requirements and downloads
   install:
-  - zh: 当前以源码分发为主，请查看仓库说明。
-    en: Currently source-distributed; see the repository for instructions.
-  faq: []
+  - zh: 点击“前往我的macOS”，打开应用详情页。
+    en: Select “Open My macOS” to view the app page.
+  - zh: 从 GitHub Releases 下载当前版本，并打开「我的命令」工作台。
+    en: Download the current release from GitHub Releases, then open My Commands.
+  faq:
+  - q:
+      zh: Z2Y Command Manager 还会单独更新吗？
+      en: Will Z2Y Command Manager still be updated separately?
+    a:
+      zh: 不会。相关能力已经并入我的macOS，并由「我的命令」工作台持续维护。
+      en: No. Its capabilities now live in My macOS and are maintained through My
+        Commands.
+  - q:
+      zh: 现在应该从哪里继续使用？
+      en: Where should I continue using these features?
+    a:
+      zh: 请点击“前往我的macOS”，下载当前版本后使用「我的命令」。
+      en: Select “Open My macOS”, download the current release, and use My Commands.
   changelog: []
 - id: z2y-book
   order: 9
@@ -1539,7 +1563,7 @@
       zh: 菜谱：233 道菜按分类筛选（iPad）
       en: 'Recipes: 233 dishes with category filters (iPad)'
 - id: my-macos
-  order: 0
+  order: 2.5
   status: available
   featured: true
   platforms:

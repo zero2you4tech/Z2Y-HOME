@@ -3,6 +3,7 @@ layout: default
 ---
 
 {% assign app_count = site.data.apps | size %}
+{% assign ordered_apps = site.data.apps | sort: "order" %}
 {% assign live_count = 0 %}
 {% for app in site.data.apps %}
   {% if app.status == "available" %}
@@ -85,7 +86,7 @@ layout: default
         </label>
       </div>
       <div class="z2y-app-grid" data-app-grid>
-        {% for app in site.data.apps %}
+        {% for app in ordered_apps %}
           {% include app-card.html app=app %}
         {% endfor %}
       </div>

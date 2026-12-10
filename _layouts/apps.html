@@ -2,6 +2,7 @@
 layout: default
 ---
 
+{% assign ordered_apps = site.data.apps | sort: "order" %}
 <div class="z2y-page z2y-index-page">
   <section class="z2y-page-hero">
     <div class="z2y-shell">
@@ -27,7 +28,7 @@ layout: default
         </label>
       </div>
       <div class="z2y-app-grid" data-app-grid>
-        {% for app in site.data.apps %}
+        {% for app in ordered_apps %}
           {% include app-card.html app=app %}
         {% endfor %}
       </div>
