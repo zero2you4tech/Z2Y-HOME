@@ -1655,9 +1655,10 @@
     zh: 一个窗口管理你的 Mac
     en: Your Mac, in one window
   summary:
-    zh: 系统监控、应用与存储治理、SSH、命令、活动轨迹、抓包、数据库和定时任务，数据默认留在本机。
-    en: System monitoring, app and storage management, SSH, commands, activity tracking,
-      packet capture, databases, and scheduled tasks — local by default.
+    zh: 系统监控、应用治理，以及“我的轨迹”“我的数据库”“我的命令”、SSH 客户端、抓包工具、剪贴板与 Clash / Mihomo 配置，数据默认留在本机。
+    en: System monitoring and app management, plus activity tracking, databases, commands,
+      SSH, packet capture, clipboard history, and Clash / Mihomo configuration — local
+      by default.
   description:
     zh: 我的macOS 把 macOS 的系统状态、应用、存储、网络与定时任务收进一个窗口，并继续扩展成一套本地工作台。除了监控、强停进程、清理大文件和查看应用连接，现在还内置
       SSH 客户端、命令历史与终端组、活动轨迹、抓包工具、SQLite / PostgreSQL / MySQL / Redis 数据库工作台、剪贴板历史和
@@ -1684,11 +1685,27 @@
     en: macOS 13.0 or later
   screens_layout: wide
   screenshots:
-  - image: "/assets/apps/My-macOS/screen-ssh.png"
+  - image: "/assets/apps/My-macOS/screen-my-commands.jpg"
     caption:
-      zh: SSH 客户端：标签终端、主机分组、SFTP、端口转发与远端状态
-      en: 'SSH client: tabbed terminals, host groups, SFTP, port forwarding, and remote
-        status'
+      zh: 我的命令：完整工作台菜单、命令分组与目录复用
+      en: 'My Commands: the full workspace menu, command groups, and saved directories'
+  - image: "/assets/apps/My-macOS/screen-my-trace.jpg"
+    caption:
+      zh: 我的轨迹：时间分布、应用使用、专注与最近活动
+      en: 'Activity tracking: time distribution, app usage, focus, and recent activity'
+  - image: "/assets/apps/My-macOS/screen-my-database.jpg"
+    caption:
+      zh: 我的数据库：连接、保存查询与本地数据库工作区
+      en: 'Database workspace: connections, saved queries, and local database work'
+  - image: "/assets/apps/My-macOS/screen-ssh-client.jpg"
+    caption:
+      zh: SSH 客户端：主机分组、终端、SFTP、端口转发与远端状态
+      en: 'SSH client: host groups, terminal, SFTP, port forwarding, and remote status'
+  - image: "/assets/apps/My-macOS/screen-packet-capture.jpg"
+    caption:
+      zh: 抓包工具：内置 libpcap 采集、显示过滤与协议分析
+      en: 'Packet capture: built-in libpcap capture, display filters, and protocol
+        analysis'
   - image: "/assets/apps/My-macOS/screen-processes.jpg"
     caption:
       zh: 进程管理：CPU、内存、磁盘、网络与告警趋势
